@@ -5,6 +5,7 @@ on:
     branches:
       - merdian-desk/pilot
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
